@@ -1,0 +1,27 @@
+{
+  "name": "kenana",
+  "displayName": "Kenana",
+  "description": "High-contrast dark theme inspired by Egypt (Neon variant)",
+  "version": "0.0.3",
+  "icon": "icon.jpg",
+  "publisher": "arsangamal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arsangamal/kenana-vscode-theme"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Kenana",
+        "uiTheme": "vs-dark",
+        "path": "./theme.json"
+      }
+    ]
+  }
+}
